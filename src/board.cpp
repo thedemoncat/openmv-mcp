@@ -8,7 +8,7 @@ static std::vector<Board> createAllBoards() {
     {0x1209, 0xABD1, 0xFFFF, "", "OpenMV Cam", "", false},
     {0x37C5, 0x1202, 0xFFFF, "M4", "OpenMV Cam M4", "OMV2 F4 256 JPEG", false},
     {0x37C5, 0x1203, 0xFFFF, "M7", "OpenMV Cam M7", "OMV3 F7 512", true},
-    {0x37C5, 0x1204, 0xFFFF, "H7", "OpenMV Cam H7", "OMV4 H7 1024", true},
+    {0x37C5, 0x1204, 0xFFFF, "H7", "OpenMV Cam H7", "OMV4 H7 1024", false},
     {0x37C5, 0x124A, 0xFFFF, "H7", "OpenMV Cam H7 Plus", "OMV4P H7 32768 SDRAM", true},
     {0x37C5, 0x1205, 0xFFFF, "H7", "OpenMV Pure Thermal", "OPENMVPT 65536 SDRAM", true},
     {0x37C5, 0x1060, 0xFFFF, "IMXRT1060", "OpenMV Cam RT1062", "OMVRT1060 32768 SDRAM", true},
